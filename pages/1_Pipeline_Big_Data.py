@@ -59,7 +59,7 @@ st.caption(
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Lignes de logs traitées", espace(11175629))
 c2.metric("Blocs HDFS", espace(575061))
-c3.metric("Anomalies (étiquetées)", f"{espace(16838)} (2,93 %)")
+c3.metric("Anomalies (2,93 %)", espace(16838))
 c4.metric("Écart avec la matrice officielle", "0 bloc")
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs(
@@ -115,10 +115,10 @@ with tab1:
             "│   ├── anomaly_label.csv\n"
             "│   ├── Event_occurrence_matrix.csv\n"
             "│   └── HDFS.log_templates.csv\n"
-            "├── parsed_blocks/            (Parquet : une ligne par bloc et par log)\n"
-            "├── events_blocks/            (Parquet : événement de chaque ligne)\n"
-            "├── event_matrix_spark/       (Parquet : matrice bloc × événement)\n"
-            "└── model_rf_mllib/           (modèle Random Forest MLlib)",
+            "├── parsed_blocks/            (Parquet)\n"
+            "├── events_blocks/            (Parquet)\n"
+            "├── event_matrix_spark/       (Parquet)\n"
+            "└── model_rf_mllib/           (modèle MLlib)",
             language="text",
         )
 
@@ -136,7 +136,7 @@ with tab2:
     q1, q2, q3 = st.columns(3)
     q1.metric("Lignes non reconnues", "0")
     q2.metric("Lignes sans identifiant de bloc", "0")
-    q3.metric("Blocs distincts trouvés", f"{espace(575061)} (référence : 575 061)")
+    q3.metric("Blocs distincts (= référence)", espace(575061))
 
     a, b = st.columns(2)
     with a:
