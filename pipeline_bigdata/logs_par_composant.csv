@@ -1,0 +1,10 @@
+component,count
+dfs.FSNamesystem,3700245
+dfs.DataNode$PacketResponder,3413350
+dfs.DataNode$DataXceiver,2518678
+dfs.FSDataset,1407597
+dfs.DataBlockScanner,120046
+dfs.DataNode,7002
+dfs.DataNode$DataTransfer,6946
+dfs.DataNode$BlockReceiver,1718
+dfs.PendingReplicationBlocks$PendingReplicationMonitor,47

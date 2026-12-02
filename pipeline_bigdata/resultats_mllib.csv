@@ -1,0 +1,2 @@
+modele,precision,rappel,f1,auc,ap,VN,FP,FN,VP
+Random Forest MLlib,0.9792,0.9997,0.9893,0.9999,0.9966,111353,72,1,3384
